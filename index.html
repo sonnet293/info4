@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>이터널 하베스트 — 공식 룰북</title>
+<meta name="description" content="보드게임 '이터널 하베스트' 공식 규칙 문서" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+<link rel="stylesheet" as="style" crossorigin
+  href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<div class="app">
+
+  <!-- 상단 헤더 -->
+  <header class="topbar">
+    <button class="icon-btn menu-toggle" id="menuToggle" aria-label="목차 열기" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <a href="#ch-1" class="brand">
+      <span class="brand-mark">EH</span>
+      <span class="brand-text">
+        <strong>이터널 하베스트</strong>
+        <small>공식 룰북</small>
+      </span>
+    </a>
+
+    <div class="topbar-actions">
+      <button class="icon-btn theme-toggle" id="themeToggle" aria-label="다크모드 전환">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 4.5V2m0 20v-2.5M4.5 12H2m20 0h-2.5M6.3 6.3 4.6 4.6m14.8 14.8-1.7-1.7M6.3 17.7l-1.7 1.7M19.4 4.6l-1.7 1.7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="1.8"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a7 7 0 0 0 11 11Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <!-- 사이드바 오버레이 (모바일) -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- 사이드바 목차 -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-inner">
+        <div class="sidebar-title">목차</div>
+        <nav id="toc" class="toc" aria-label="문서 목차"></nav>
+      </div>
+    </aside>
+
+    <!-- 본문 -->
+    <main class="content-wrap">
+      <article id="content" class="content"></article>
+
+      <nav class="page-nav" aria-label="이전/다음 챕터">
+        <button class="page-nav-btn prev" id="prevBtn">
+          <span class="pn-arrow">←</span>
+          <span class="pn-text">
+            <small>이전</small>
+            <strong id="prevTitle"></strong>
+          </span>
+        </button>
+        <button class="page-nav-btn next" id="nextBtn">
+          <span class="pn-text align-right">
+            <small>다음</small>
+            <strong id="nextTitle"></strong>
+          </span>
+          <span class="pn-arrow">→</span>
+        </button>
+      </nav>
+
+      <footer class="content-footer">
+        <p>이터널 하베스트 공식 룰북 · 임의 예시 문서 · v1.0</p>
+      </footer>
+    </main>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
